@@ -52,3 +52,4 @@ To train a replacement model on your own labelled image folders, use Python 3.11
 - The included disease model is trained on PlantVillage images; results may be less reliable on field photos. Validate locally and confirm disease with a plant-health specialist before treatment.
 - The local SQLite database is suitable for a single-machine development setup. Add production deployment hardening, HTTPS, CSRF protection, backups, and a managed database before exposing it publicly.
 # Fieldwise
+# Fieldwise
