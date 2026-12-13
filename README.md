@@ -54,3 +54,4 @@ To train a replacement model on your own labelled image folders, use Python 3.11
 # Fieldwise
 # Fieldwise
 # Fieldwise
+# Fieldwise
