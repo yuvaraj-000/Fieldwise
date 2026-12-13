@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+instance/
+
+fieldwise.db
+fieldwise.db-shm
+fieldwise.db-wal
+models/*.joblib
+models/*.keras
+models/*labels.json
+uploads/*
+!uploads/.gitkeep

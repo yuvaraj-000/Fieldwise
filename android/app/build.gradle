@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.fieldwise.app'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'com.fieldwise.app'
+  minSdk 23
+  targetSdk 34
+  versionCode 1
+  versionName '1.0'
+  def endpoint = project.findProperty('FIELDWISE_URL') ?: 'http://10.0.2.2:5000/'
+  if (!(endpoint ==~ /https?:\/\/[A-Za-z0-9.\-:\/]+/)) throw new GradleException('Set FIELDWISE_URL to a valid HTTP(S) server URL')
+  buildConfigField 'String', 'SERVER_URL', '"' + endpoint + '"'
+ }
+ buildFeatures { buildConfig true }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
